@@ -1,0 +1,6 @@
+{
+  "name": "Painting Lovers Art Share",
+  "description": "A safe, creative space for kids to share their painting artwork, draw on an interactive canvas, get friendly feedback, and features AI comment moderation and parental controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,86 @@
+{
+  "artworks": [
+    {
+      "id": "art-1",
+      "title": "My Happy Sunshine",
+      "author": "Lily",
+      "authorAge": 8,
+      "description": "I painted a giant yellow sun with beautiful rainbow stripes underneath. It makes me feel warm and happy!",
+      "imageData": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzAwIiB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIj4KICAgIDxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIGZpbGw9IiNmZWYwOGEiIG9wYWNpdHk9IjAuMyIvPgogICAgPGNpcmNsZSBjeD0iMjAwIiBjeT0iMTEwIiByPSI0NSIgZmlsbD0iI2Y1OWUwYiIvPgogICAgPHBhdGggZD0iTSAxMjAgMjIwIFEgMjAwIDEyMCAyODAgMjIwIiBzdHJva2U9IiNlZjQ0NDQiIHN0cm9rZS13aWR0aD0iMTIiIGZpbGw9Im5vbmUiLz4KICAgIDxwYXRoIGQ9Ik0gMTM1IDIyMCBRIDIwMCAxNDAgMjY1IDIyMCIgc3Ryb2tlPSIjZjk3MzE2IiBzdHJva2Utd2lkdGg9IjEyIiBmaWxsPSJub25lIi8+CiAgICA8cGF0aCBkPSJNIDE1MCAyMjAgUSAyMDAgMTYwIDI1MCAyMjAiIHN0cm9rZT0iI2VhYjMwOCIgc3Ryb2tlLXdpZHRoPSIxMiIgZmlsbD0ibm9uZSIvPgogICAgPHBhdGggZD0iTSAxNjUgMjIwIFEgMjAwIDE4MCAyMzUgMjIwIiBzdHJva2U9IiMyMmM1NWUiIHN0cm9rZS13aWR0aD0iMTIiIGZpbGw9Im5vbmUiLz4KICAgIDxwYXRoIGQ9Ik0gMTgwIDIyMCBRIDIwMCAyMDAgMjIwIDIyMCIgc3Ryb2tlPSIjM2I4MmY2IiBzdHJva2Utd2lkdGg9IjEyIiBmaWxsPSJub25lIi8+CiAgICA8Y2lyY2xlIGN4PSIxODUiIGN5PSIxMDAiIHI9IjQiIGZpbGw9IiMwMDAwMDAiLz4KICAgIDxjaXJjbGUgY3g9IjIxNSIgY3k9IjEwMCIgcj0iNCIgZmlsbD0iIzAwMDAwMCIvPgogICAgPHBhdGggZD0iTSAxOTMgMTE4IFEgMjAwIDEyNSAyMDcgMTE4IiBzdHJva2U9IiMwMDAwMDAiIHN0cm9rZS13aWR0aD0iMyIgZmlsbD0ibm9uZSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+CiAgICA8cGF0aCBkPSJNIDgwIDIzMCBRIDExMCAyMDAgMTQwIDIzMCBRIDE3MCAyMDAgMjAwIDIzMCBRIDIzMCAyMDAgMjYwIDIzMCBRIDI5MCAyMDAgMzIwIDIzMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmZmZmIiBzdHJva2Utd2lkdGg9IjE2IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KICA8L3N2Zz4=",
+      "timestamp": "2026-07-17T20:38:45.348Z",
+      "likes": 12
+    },
+    {
+      "id": "art-2",
+      "title": "Friendly Blue Whale",
+      "author": "Leo",
+      "authorAge": 10,
+      "description": "A giant happy blue whale playing in deep ocean waves with bubbles and yellow sea stars.",
+      "imageData": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzAwIiB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIj4KICAgIDxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIGZpbGw9IiNiYWU2ZmQiIG9wYWNpdHk9IjAuNCIvPgogICAgPHBhdGggZD0iTSAxMDAgMTgwIEMgMTIwIDEyMCwgMjgwIDEyMCwgMzAwIDE3MCBDIDMxMCAxODAsIDMzMCAxNjAsIDM0MCAxNTAgQyAzNDIgMTY1LCAzMzAgMTkwLCAzMDUgMTk1IEMgMjcwIDIwNSwgMTIwIDIwNSwgMTAwIDE4MCBaIiBmaWxsPSIjMDI4NGM3Ii8+CiAgICA8cGF0aCBkPSJNIDEyMCAxODAgUSAxNDAgMTk1IDE2MCAxODAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzAzNjlhMSIgc3Ryb2tlLXdpZHRoPSIzIi8+CiAgICA8Y2lyY2xlIGN4PSIxNTAiIGN5PSIxNTUiIHI9IjQiIGZpbGw9IiNmZmZmZmYiLz4KICAgIDxjaXJjbGUgY3g9IjE1MSIgY3k9IjE1NiIgcj0iMiIgZmlsbD0iIzAwMDAwMCIvPgogICAgPHBhdGggZD0iTSAyMzAgMTQwIFEgMjEwIDEyMCAyMjAgMTAwIFEgMjMwIDEyMCAyNDAgMTQ1IiBmaWxsPSIjMzhiZGY4Ii8+CiAgICA8cGF0aCBkPSJNIDIzMyAxMzAgQyAyMzggMTIwLCAyNDggMTE1LCAyNTUgMTI1IiBmaWxsPSJub25lIiBzdHJva2U9IiMzOGJkZjgiIHN0cm9rZS13aWR0aD0iMiIvPgogICAgPGNpcmNsZSBjeD0iODAiIGN5PSI5MCIgcj0iOCIgZmlsbD0iI2VhYjMwOCIgLz4KICAgIDxwYXRoIGQ9Ik0gODAgNzUgTCA4MCAxMDUgTSA2NSA5MCBMIDk1IDkwIE0gNzAgODAgTCA5MCAxMDAgTSA3MCAxMDAgTCA5MCA4MCIgc3Ryb2tlPSIjZWFiMzA4IiBzdHJva2Utd2lkdGg9IjIiLz4KICAgIDxwYXRoIGQ9Ik0gNTAgMjIwIFEgMTAwIDIwMCAxNTAgMjIwIFEgMjAwIDI0MCAyNTAgMjIwIFEgMzAwIDIwMCAzNTAgMjIwIiBmaWxsPSJub25lIiBzdHJva2U9IiMwMjg0YzciIHN0cm9rZS13aWR0aD0iNiIvPgogIDwvc3ZnPg==",
+      "timestamp": "2026-07-17T22:38:45.348Z",
+      "likes": 9
+    },
+    {
+      "id": "art-3",
+      "title": "Magical Forest Toadstool",
+      "author": "Maya",
+      "authorAge": 11,
+      "description": "A bright red toadstool mushroom with white spots. There are sparkles and grass around it.",
+      "imageData": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzAwIiB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIj4KICAgIDxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIGZpbGw9IiNiYmY3ZDAiIG9wYWNpdHk9IjAuMyIvPgogICAgPCEtLSBNdXNocm9vbSBTdGVtIC0tPgogICAgPHBhdGggZD0iTSAxNzAgMjQwIFEgMTgwIDE2MCAyMDAgMTYwIFEgMjIwIDE2MCAyMzAgMjQwIiBmaWxsPSIjZmVmMDhhIiBzdHJva2U9IiNjYThhMDQiIHN0cm9rZS13aWR0aD0iMiIvPgogICAgPCEtLSBNdXNocm9vbSBDYXAgLS0+CiAgICA8cGF0aCBkPSJNIDExMCAxNjAgQyAxMTAgODAsIDI5MCA4MCwgMjkwIDE2MCBDIDI5MCAxNzAsIDI3MCAxNzUsIDIwMCAxNzUgQyAxMzAgMTc1LCAxMTAgMTcwLCAxMTAgMTYwIFoiIGZpbGw9IiNlZjQ0NDQiLz4KICAgIDwhLS0gTXVzaHJvb20gU3BvdHMgLS0+CiAgICA8Y2lyY2xlIGN4PSIxNTAiIGN5PSIxMjAiIHI9IjEyIiBmaWxsPSIjZmZmZmZmIi8+CiAgICA8Y2lyY2xlIGN4PSIyMDAiIGN5PSIxMTAiIHI9IjE0IiBmaWxsPSIjZmZmZmZmIi8+CiAgICA8Y2lyY2xlIGN4PSIyNTAiIGN5PSIxMzAiIHI9IjEwIiBmaWxsPSIjZmZmZmZmIi8+CiAgICA8Y2lyY2xlIGN4PSIxODAiIGN5PSIxNDUiIHI9IjgiIGZpbGw9IiNmZmZmZmYiLz4KICAgIDxjaXJjbGUgY3g9IjIyMCIgY3k9IjE0NSIgcj0iOSIgZmlsbD0iI2ZmZmZmZiIvPgogICAgPCEtLSBHcmFzcyAtLT4KICAgIDxwYXRoIGQ9Ik0gODAgMjUwIEwgOTAgMjIwIEwgMTAwIDI1MCBNIDEyMCAyNTUgTCAxMjUgMjMwIEwgMTM1IDI1NSBNIDI4MCAyNTAgTCAyOTAgMjE1IEwgMzAwIDI1MCBNIDMyMCAyNTIgTCAzMjUgMjM1IEwgMzM1IDI1MiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjJjNTVlIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogICAgPHBhdGggZD0iTSA0MCAyNTAgTCAzNjAgMjUwIiBzdHJva2U9IiMxNmEzNGEiIHN0cm9rZS13aWR0aD0iOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+CiAgPC9zdmc+",
+      "timestamp": "2026-07-18T00:38:45.348Z",
+      "likes": 15
+    }
+  ],
+  "comments": [
+    {
+      "id": "c-1",
+      "artworkId": "art-1",
+      "author": "Sam",
+      "text": "Wow Lily, I love the colors! The rainbow is so pretty! 🌈",
+      "timestamp": "2026-07-17T20:50:45.348Z",
+      "status": "approved"
+    },
+    {
+      "id": "c-2",
+      "artworkId": "art-1",
+      "author": "Sparky the Art Buddy 🎨",
+      "text": "Lily, your happy sun is absolutely glowing! 🌟 The way you drew the colorful rainbow rays brings so much joy. Keep creating amazing masterpieces! ✨",
+      "timestamp": "2026-07-17T20:44:45.348Z",
+      "status": "approved",
+      "isAiBuddy": true
+    },
+    {
+      "id": "c-3",
+      "artworkId": "art-2",
+      "author": "Emma",
+      "text": "The waves look so realistic! This is an awesome whale! 🐋",
+      "timestamp": "2026-07-17T23:08:45.348Z",
+      "status": "approved"
+    },
+    {
+      "id": "c-4",
+      "artworkId": "art-2",
+      "author": "Sparky the Art Buddy 🎨",
+      "text": "Leo, what a spectacular whale! 🌊 I love the happy expression and those adorable little yellow sea stars. Your marine artwork is fantastic! 🎨",
+      "timestamp": "2026-07-17T22:44:45.348Z",
+      "status": "approved",
+      "isAiBuddy": true
+    }
+  ],
+  "parentConfig": {
+    "parentPin": "1234",
+    "aiModerationEnabled": true,
+    "presetOnlyMode": false,
+    "requirePreApproval": false,
+    "aiArtBuddyEnabled": true,
+    "customBlockedKeywords": [
+      "hate",
+      "ugly",
+      "stupid",
+      "dumb",
+      "bad",
+      "trash",
+      "worst"
+    ]
+  }
+}
